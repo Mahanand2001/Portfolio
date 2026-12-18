@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1747 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(MAHANAND SHARMA) Tj T*
+(Software Engineer | React.js | Next.js | MERN Stack) Tj T*
+(Thane, Maharashtra, India | Sharmamahanand387@gmail.com) Tj T*
+(LinkedIn: linkedin.com/in/mahanandsharma | GitHub: github.com/mahanandsharma) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(PROFESSIONAL EXPERIENCE) Tj T*
+(Tata Consultancy Services \(TCS\) - Belapur, Navi Mumbai) Tj T*
+(Software Engineer - Frontend \(React.js / Next.js\) | Aug 2024 - Oct 2025) Tj T*
+(- Developed and maintained 3+ production-grade React.js/Next.js apps.) Tj T*
+(- Improved application performance by 30% via code splitting & caching.) Tj T*
+(- Supported workflows for 50+ production support engineers.) Tj T*
+(- Implemented REST API integrations & TanStack Query state management.) Tj T*
+(- Improved data consistency by 15% and reduced issue identification by 12%.) Tj T*
+(- Contributed to reducing sprint backlog by 20% in Agile/Scrum teams.) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(FEATURED PROJECTS) Tj T*
+(Plume Post \(MERN Social Media App\) - https://plumepost.netlify.app/) Tj T*
+(- JWT authentication, post creation, image uploads, interactive feeds.) Tj T*
+(Project Sync Up \(College Project Management System\)) Tj T*
+(- Role-based access, guide assignment, designed for 200+ students.) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(EDUCATION & CERTIFICATIONS) Tj T*
+(B.E. in Computer Science - Terna Engineering College, Navi Mumbai \(2024\)) Tj T*
+(Certifications: AWS Certified Cloud Practitioner \(or pursuing\),) Tj T*
+(Meta Front-End Developer, freeCodeCamp JS Algorithms & Responsive Design) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002039 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2109
+%%EOF
